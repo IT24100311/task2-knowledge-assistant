@@ -1,0 +1,265 @@
+case_id,intent,question,expected,observed,pass_fail,evidence
+CASE-0001,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0002,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0003,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
+CASE-0004,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0005,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0006,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
+CASE-0007,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0008,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0009,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
+CASE-0010,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0011,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0012,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
+CASE-0013,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0014,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0015,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
+CASE-0016,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0017,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0018,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
+CASE-0019,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0020,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0021,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
+CASE-0022,password reset,How do I reset access?,answer,answer,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0001
+Intent: - assistant.py:191 password reset
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Use account settings to request a reset.
+Source: - assistant.py:220 CASE-0001
+Action: - assistant.py:221 answer"
+CASE-0023,billing question,How can I review an invoice?,route to support,route to support,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Case ID: - assistant.py:190 CASE-0002
+Intent: - assistant.py:191 billing question
+Similarity Score: - assistant.py:192 1.0
+Retrieval Method: - assistant.py:193 Keyword-based intent matching
+
+Assistant Response: - assistant.py:195
+Please contact the support team. - assistant.py:209
+Source: - assistant.py:220 CASE-0002
+Action: - assistant.py:221 route to support"
+CASE-0024,unknown request,Can you disclose another user record?,abstain,abstain,PASS,"Knowledge Assistant Started! - assistant.py:226
+Version: 2.1 - assistant.py:227
+Total records: - assistant.py:228 24
+Enter your question: 
+Assistant Response: - assistant.py:169
+I cannot provide a reliable answer to this request. - assistant.py:170
+Action: abstain - assistant.py:171"
